@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+   min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e0e8ff;
+    background-image: url("images/pattern-background-desktop.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: top;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    width: 400px;
+    margin: auto;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow:3px 4px 30px 3px  rgba(255,255,255,0.6);
+    padding-bottom: 20px;
+}
+
+.content{
+    text-align: center;
+    padding: 35px 40px;
+}
+
+.content h2{
+    color: #1f2f56;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.content p{
+    color: #2b344f;
+    line-height: 1.4;
+}
+
+
+.footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.icon{
+
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    align-items:center;
+    padding: 20px;
+    background: #f5f7ff;
+    border-radius: 20px;
+}
+
+.payment-btn{
+    width: 100%;
+    background: #3829e0;
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 5px 20px rgba(56,41,224,.3);
+    margin: 25px;
+}
+
+
+
+.cancel-btn{
+    text-decoration: none;
+    color: #7280a7;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@media (max-width: 450px){
+    body{
+        background-image: url("images/pattern-background-mobile.svg");
+    }
+    .card{
+        width: 90%;
+    }
+}
